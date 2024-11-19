@@ -1,6 +1,6 @@
 # Database Design and Integration
 
-The UniVerse application uses **Firebase Firestore** as its primary database, leveraging a NoSQL structure for flexibility and scalability. Below is an enhanced view of the database design.
+The UniVerse application uses **Firebase Firestore** as its primary database, leveraging a NoSQL structure for flexibility and scalability. Below is an enhanced view of the database design:
 
 ---
 
