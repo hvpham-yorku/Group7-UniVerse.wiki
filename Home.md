@@ -30,7 +30,7 @@ UniVerse aims to:
 ---
 
 ## Contribution
-We welcome contributions to UniVerse! Please refer to the [Contribution Guidelines](https://github.com/your-repo-link/wiki/Contribution-Guidelines) for more details on how to get started.
+We welcome contributions to UniVerse! Please refer to the [Contribution Guidelines](https://github.com/hvpham-yorku/Group7-UniVerse/wiki/Contributing-to-Universe) for more details on how to get started.
 
 ---
 
