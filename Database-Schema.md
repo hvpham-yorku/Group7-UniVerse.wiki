@@ -4,7 +4,7 @@ The UniVerse application uses **Firebase Firestore** as its primary database, le
 
 ---
 
-## Database Schema Collections Table
+## Database Collections Table
 
 
 ### **UserProfile**
