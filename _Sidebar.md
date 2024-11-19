@@ -9,6 +9,6 @@
 - **Contributing**
   - [Pull Requests: Guidelines](Pull-Requests-Guidelines)
   - [Issues Handling](Issues-Handling)
-  - [Contributing to Universe](Contributing-to-Documentation)
+  - [Contributing to Universe](Contributing-to-Universe)
 - **Testing**
   - [Testing Universe](Testing-Universe)
