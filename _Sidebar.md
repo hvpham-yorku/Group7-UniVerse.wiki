@@ -1,0 +1,14 @@
+## UniVerse Documentation
+- [Home](Home)
+- **Getting Started**
+  - [User Guide](User-Guide)
+  - [Major Changes to Sprint 1](Major-Changes-to-Sprint-1)
+- **Technical Documentation**
+  - [Code Architecture](Code-Architecture)
+  - [Database Schema](Database-Schema)
+- **Contributing**
+  - [Pull Requests: Guidelines](Pull-Requests-Guidelines)
+  - [Issues Handling](Issues-Handling)
+  - [Contributing to Universe](Contributing-to-Documentation)
+- **Testing**
+  - [Testing Universe](Testing-Universe)
