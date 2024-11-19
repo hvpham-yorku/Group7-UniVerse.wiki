@@ -37,14 +37,14 @@ We welcome contributions to UniVerse! Please refer to the [Contribution Guidelin
 ## Documentation Sections
 Explore the following sections for more information:
 
-- [User Guide](https://github.com/your-repo-link/wiki/User-Guide)
-- [Major Changes to Sprint 1](https://github.com/your-repo-link/wiki/Major-Changes-to-Sprint-1)
-- [Code Architecture](https://github.com/your-repo-link/wiki/Code-Architecture)
-- [Pull Requests: Guidelines](https://github.com/your-repo-link/wiki/Pull-Requests-Guidelines)
-- [Issues Handling](https://github.com/your-repo-link/wiki/Issues-Handling)
-- [Database Schema](https://github.com/your-repo-link/wiki/Database-Schema)
-- [Testing Universe](https://github.com/your-repo-link/wiki/Testing-Universe)
-- [Contributing to Documentation](https://github.com/your-repo-link/wiki/Contributing-to-Documentation)
+- [User Guide](https://github.com/hvpham-yorku/Group7-UniVerse/wiki/User-Guide)
+- [Major Changes to Sprint 1](https://github.com/hvpham-yorku/Group7-UniVerse/wiki/Major-Changes-to-Sprint-1)
+- [Code Architecture](https://github.com/hvpham-yorku/Group7-UniVerse/wiki/Code-Architecture)
+- [Pull Requests: Guidelines](https://github.com/hvpham-yorku/Group7-UniVerse/wiki/Pull-Requests-Guidelines)
+- [Issues Handling](https://github.com/hvpham-yorku/Group7-UniVerse/wiki/Issues-Handling)
+- [Database Schema](https://github.com/hvpham-yorku/Group7-UniVerse/wiki/Database-Schema)
+- [Testing Universe](https://github.com/hvpham-yorku/Group7-UniVerse/wiki/Testing-Universe)
+- [Contributing to Documentation](https://github.com/hvpham-yorku/Group7-UniVerse/wiki/Contributing-to-Universe)
 
 ---
 
