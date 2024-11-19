@@ -1,4 +1,4 @@
-# Welcome to UniVerse 
+# Welcome to UniVerse! 
 
 UniVerse is a social networking application designed to connect users based on shared hobbies and interests. By focusing on specific activities, UniVerse fosters meaningful connections and helps users engage in group activities with new friends.
 
