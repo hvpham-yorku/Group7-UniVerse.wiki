@@ -46,7 +46,7 @@ We welcome contributions to the UniVerse project and its documentation! Please f
    - Go to the original repository on GitHub.
    - Open a Pull Request (PR) from your branch to the `main` branch of the original repository.
    - Provide a detailed description of your changes, referencing any related Trello tickets or GitHub issues.
-   - Check the [Pull Request Guidelines](https://github.com/hvpham-yorku/Group7-UniVerse/wiki/Pull-Requests-Guidelines) for more information on creating pull requests.
+   - Check the [Pull Request: Guidelines](https://github.com/hvpham-yorku/Group7-UniVerse/wiki/Pull-Requests-Guidelines) for more information on creating pull requests.
 
 ---
 
