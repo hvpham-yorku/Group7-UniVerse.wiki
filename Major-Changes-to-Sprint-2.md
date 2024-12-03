@@ -7,10 +7,12 @@
    - Updates in real time
 2. **Community Page**: Enabled users to:
    - Create interest-based groups
+   - See a displayed list of groups that were created.
    - Join interest-based groups
    - Add friends directly from group pages
    - Manage group memberships (e.g. leave groups)
    - Delete groups they’ve created
+   - See information and rules for the group before joining
 3. **Edit User Profile**: Users can now update their bio, profile picture, and interests.
 4. **AI Chatbot in Messaging**: Integrated an AI chatbot for users to:
    - Ask questions
