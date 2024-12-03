@@ -3,6 +3,7 @@
 - **Getting Started**
   - [User Guide](User-Guide)
   - [Major Changes to Sprint 1](Major-Changes-to-Sprint-1)
+  - [Major Changes to Sprint 2](Major-Changes-to-Sprint-2)
 - **Technical Documentation**
   - [Code Architecture](Code-Architecture)
   - [Database Schema](Database-Schema)
